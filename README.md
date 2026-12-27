@@ -1,3 +1,7 @@
+> **Archived!** gChat was an early prototype and is no longer maintained. Its security has never been professionally reviewed, so please don't rely on it for anything sensitive. The work continues in [NoSlop](https://github.com/DeveLooped-INC/NoSlop).
+
+------------------------------------------------------
+
 > ⚠️ **WARNING: PROMETHEAN CODE INSIDE**
 > 
 > This platform, while rigorously tested and functionally robust, is the lovechild of a **super woke software noob Humanist** prompting a **super Genius AI** (Gemini 3 pro).
